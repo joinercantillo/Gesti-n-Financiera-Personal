@@ -1,0 +1,93 @@
+[
+ {
+  "w": 320,
+  "dashboard": 0,
+  "nav_dashboard": "bottomnav",
+  "movimientos": 0,
+  "nav_movimientos": "bottomnav",
+  "categorias": 0,
+  "nav_categorias": "bottomnav",
+  "presupuestos": 0,
+  "nav_presupuestos": "bottomnav",
+  "reportes": 0,
+  "nav_reportes": "bottomnav"
+ },
+ {
+  "w": 360,
+  "dashboard": 0,
+  "nav_dashboard": "bottomnav",
+  "movimientos": 0,
+  "nav_movimientos": "bottomnav",
+  "categorias": 0,
+  "nav_categorias": "bottomnav",
+  "presupuestos": 0,
+  "nav_presupuestos": "bottomnav",
+  "reportes": 0,
+  "nav_reportes": "bottomnav"
+ },
+ {
+  "w": 390,
+  "dashboard": 0,
+  "nav_dashboard": "bottomnav",
+  "movimientos": 0,
+  "nav_movimientos": "bottomnav",
+  "categorias": 0,
+  "nav_categorias": "bottomnav",
+  "presupuestos": 0,
+  "nav_presupuestos": "bottomnav",
+  "reportes": 0,
+  "nav_reportes": "bottomnav"
+ },
+ {
+  "w": 768,
+  "dashboard": 0,
+  "nav_dashboard": "sidebar",
+  "movimientos": 0,
+  "nav_movimientos": "sidebar",
+  "categorias": 0,
+  "nav_categorias": "sidebar",
+  "presupuestos": 0,
+  "nav_presupuestos": "sidebar",
+  "reportes": 0,
+  "nav_reportes": "sidebar"
+ },
+ {
+  "w": 1024,
+  "dashboard": 0,
+  "nav_dashboard": "sidebar",
+  "movimientos": 0,
+  "nav_movimientos": "sidebar",
+  "categorias": 0,
+  "nav_categorias": "sidebar",
+  "presupuestos": 0,
+  "nav_presupuestos": "sidebar",
+  "reportes": 0,
+  "nav_reportes": "sidebar"
+ },
+ {
+  "w": 1280,
+  "dashboard": 0,
+  "nav_dashboard": "sidebar",
+  "movimientos": 0,
+  "nav_movimientos": "sidebar",
+  "categorias": 0,
+  "nav_categorias": "sidebar",
+  "presupuestos": 0,
+  "nav_presupuestos": "sidebar",
+  "reportes": 0,
+  "nav_reportes": "sidebar"
+ },
+ {
+  "w": 1920,
+  "dashboard": 0,
+  "nav_dashboard": "sidebar",
+  "movimientos": 0,
+  "nav_movimientos": "sidebar",
+  "categorias": 0,
+  "nav_categorias": "sidebar",
+  "presupuestos": 0,
+  "nav_presupuestos": "sidebar",
+  "reportes": 0,
+  "nav_reportes": "sidebar"
+ }
+]

@@ -1,0 +1,32 @@
+PRUEBAS DE CONTRATO Y REGLAS DE NEGOCIO – http://localhost:3100/api/v1
+
+01 PASA   esperado 201  obtenido 201  Crear categoría de ingreso
+02 PASA   esperado 409  obtenido 409  Rechazar categoría duplicada por nombre
+03 PASA   esperado 400  obtenido 400  Rechazar tipo de categoría inválido
+04 PASA   esperado 400  obtenido 400  Rechazar color no hexadecimal
+05 PASA   esperado 400  obtenido 400  Rechazar propiedades no declaradas (whitelist)
+06 PASA   esperado 201  obtenido 201  Registrar gasto válido (monto devuelto en unidades)
+07 PASA   esperado 201  obtenido 201  Precisión monetaria con dos decimales (10.55)
+08 PASA   esperado 400  obtenido 400  Rechazar tipo de movimiento ≠ tipo de categoría
+09 PASA   esperado 404  obtenido 404  Rechazar categoría inexistente
+10 PASA   esperado 400  obtenido 400  Rechazar monto cero
+11 PASA   esperado 400  obtenido 400  Rechazar monto con tres decimales
+12 PASA   esperado 400  obtenido 400  Rechazar fecha inexistente (2026-02-30)
+13 PASA   esperado 200  obtenido 200  Filtrar movimientos por rango de fechas
+14 PASA   esperado 200  obtenido 200  Actualizar monto de un movimiento (PATCH)
+15 PASA   esperado 404  obtenido 404  PATCH de movimiento inexistente
+16 PASA   esperado 200  obtenido 200  Eliminar movimiento
+17 PASA   esperado 404  obtenido 404  Eliminar movimiento ya eliminado
+18 PASA   esperado 201  obtenido 201  Crear presupuesto de gasto
+19 PASA   esperado 400  obtenido 400  Rechazar presupuesto de categoría de ingreso
+20 PASA   esperado 409  obtenido 409  Rechazar presupuesto duplicado categoría/mes
+21 PASA   esperado 400  obtenido 400  Rechazar mes con formato inválido
+22 PASA   esperado 200  obtenido 200  Listar presupuestos filtrando por mes
+23 PASA   esperado 200  obtenido 200  Reporte mensual: ingresos, gastos y balance
+24 PASA   esperado 200  obtenido 200  Reporte por categoría agrupa por categoría y tipo
+25 PASA   esperado 400  obtenido 400  Reporte exige mes con formato YYYY-MM
+26 PASA   esperado 409  obtenido 409  No eliminar categoría con movimientos asociados
+27 PASA   esperado 200  obtenido 200  Eliminar categoría sin movimientos
+28 PASA   esperado 404  obtenido 404  Ruta inexistente
+
+Resultado: 28/28 pruebas superadas

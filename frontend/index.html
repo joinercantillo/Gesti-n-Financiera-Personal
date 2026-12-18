@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gestión Financiera Personal</title>
+<meta name="description" content="Dashboard responsivo para la API de Gestión Financiera Personal">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231F4E79'/%3E%3Cpath d='M8 22l5-6 4 3 7-9' stroke='%23fff' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<div class="app">
+  <aside class="sidebar" aria-label="Navegación principal">
+    <div class="brand"><span class="logo">$</span><span><b>Finanzas</b><small>Gestión personal</small></span></div>
+    <nav id="sidenav"></nav>
+    <p class="side-note">API REST · <code>/api/v1</code></p>
+  </aside>
+  <div class="content">
+    <header class="topbar">
+      <div class="brand m-only"><span class="logo">$</span></div>
+      <h1 id="title">Dashboard</h1>
+      <div class="month" role="group" aria-label="Mes consultado">
+        <button id="prev" aria-label="Mes anterior">‹</button>
+        <span id="monthLabel"></span>
+        <button id="next" aria-label="Mes siguiente">›</button>
+      </div>
+      <button class="btn primary d-only" id="newTx">+ Nuevo movimiento</button>
+    </header>
+    <main id="main" tabindex="-1"></main>
+  </div>
+  <nav class="bottomnav" id="bottomnav" aria-label="Navegación móvil"></nav>
+  <button class="fab" id="fab" aria-label="Nuevo movimiento">+</button>
+</div>
+<dialog id="modal"></dialog>
+<div id="toasts" aria-live="polite"></div>
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
